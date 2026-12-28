@@ -1,12 +1,21 @@
 # Thread Network Tool
 
-A local application for understanding Thread networks and joining compatible border routers to a chosen existing network.
+> [!WARNING]
+> **Eeros may switch back after joining Apple’s Thread network.** On a network you rely on, use read-only checks and **do not use Join**.
+>
+> One user reported having to rejoin after every Eero reboot. Another saw an uncertain result and never observed a join. We have yet to verify a durable join through a restart, power loss and a firmware update on any Eero model.
+>
+> The Mac alpha can change the **entire source Thread network**. It has no automatic rollback. If the result is uncertain, **stop and check status. Do not repeat Join, reset devices or regenerate credentials.**
+>
+> [Evidence and test criteria](docs/EERO-PERSISTENCE.md) · [Report isolated test results](https://github.com/Guntheruk/thread-network-tool/issues/10)
 
-**Developer alpha — v0.1.0-alpha.1.** Default packages inspect credentials, discover routers and perform authenticated reads. The explicit [Mac Eero alpha](docs/MAC-ALPHA.md) also includes the real source-network join worker, confirmation and recovery flow. It requires an empty source network and complete credentials for both networks, using guided eero copying, existing Home Assistant or Advanced input. Automatic Apple credential retrieval is outside this alpha. Physical/vendor compatibility remains unverified for this packaged app. A separate Linux profile exercises guarded moves against isolated software routers. Home Assistant and AI are not required by the core.
+Thread Network Tool lets you discover Thread border routers, inspect credentials locally and check which network a router reports through an authenticated read. Default builds are read-only.
+
+**Developer alpha — v0.1.0-alpha.1.** The [Mac download](docs/MAC-ALPHA.md) also includes an experimental Join action for isolated testing. It requires an empty source network and complete credentials for both networks. The app accepts guided eero copying, existing Home Assistant credentials or Advanced input. It cannot retrieve Apple credentials automatically. The Linux simulation runs separately. You can use the tool without Home Assistant or an AI service.
 
 ## Try it or contribute
 
-[Developer alpha release and Mac download](https://github.com/Guntheruk/thread-network-tool/releases/tag/v0.1.0-alpha.1)
+[Mac developer alpha and safety notice](https://github.com/Guntheruk/thread-network-tool/releases/tag/v0.1.0-alpha.1)
 · [Contributing](CONTRIBUTING.md)
 · [Offer help or report a problem](https://github.com/Guntheruk/thread-network-tool/issues/new/choose)
 

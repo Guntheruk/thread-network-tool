@@ -1,5 +1,8 @@
 # Mac Eero alpha
 
+> [!WARNING]
+> **Eero joins may revert after a restart.** Keep Join off working networks. Use only isolated spare equipment with an empty source network. If a result is uncertain, stop and check status without retrying. [Read the evidence and test criteria](EERO-PERSISTENCE.md).
+
 ## Scope
 
 Owner direction on 26 October 2026: finish a real Mac Eero joining flow using
