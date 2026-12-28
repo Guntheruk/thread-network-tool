@@ -1,5 +1,8 @@
 # Compatibility and evidence
 
+> [!WARNING]
+> **Eero-to-Apple joining is experimental.** Users have reported a failed join and reversion after reboot. No retail model and firmware combination has passed the [persistence checks](EERO-PERSISTENCE.md). Use read-only checks on working networks.
+
 This is a source capability inventory, not a promise that every Thread device
 or platform works. “Implemented” describes code; “verified” names the evidence
 that has actually been collected. Advertisements, credential access, router

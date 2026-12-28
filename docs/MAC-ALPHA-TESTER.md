@@ -1,5 +1,8 @@
 # Mac Eero developer alpha: tester quickstart
 
+> [!WARNING]
+> **Eero joins may revert after a restart.** Keep Join off working networks. Use only isolated spare equipment with an empty source network. If a result is uncertain, stop and check status without retrying. [Read the evidence and test criteria](EERO-PERSISTENCE.md).
+
 This developer prerelease welcomes code review and isolated testing. The packaged join has been tested with synthetic peers; retail Eero migration and recovery remain unverified. The Mac package is ad hoc signed, with no Developer ID or notarization; clean-Mac installation and full-app execution on Intel hardware are unverified. General household pilot participation has separate [pilot gates](PILOT.md). See the [acceptance record](MAC-ALPHA-ACCEPTANCE.md) for compiled-code evidence and the [release assets](RELEASE-ASSETS.md) for the published ZIP's source and checksum.
 
 **Do not use a working household as a test network.** A real join needs a separately authorized, controlled setup. The action changes the entire source Thread network, not just the Eero you select. It can interrupt that network, does not move accessories, and has no automatic rollback. The source must have no accessories; independently inventory it and all source Eeros. A missing advertisement or an empty list in the app does not prove the network is empty or that every Eero is present.

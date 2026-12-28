@@ -1,3 +1,16 @@
+# Eero persistence review — 28 December 2026
+
+Use read-only diagnostics on working networks. The [evidence review](docs/EERO-PERSISTENCE.md)
+distinguishes the earlier standalone experiment, reports of unsuccessful or temporary
+joins and the short verification window in the published Mac alpha. No controlled
+retail result establishes persistence through restarts, power loss and updates.
+The trigger for the observed separation remains unknown.
+
+This documentation update covers GitHub main at `4a8ef03` and the alpha application
+built from `7422ddc`. The Mac download still includes the experimental Join action.
+No application or firmware changes, household testing or hosted checks were made
+for this review.
+
 # Join screen clarity — 27 October 2026
 
 The join entry now sits in the top action row above the router list. Mac setup
